@@ -397,5 +397,3 @@ if (feedbackTrack && feedbackGroup) {
   duplicateFeedbackGroup.setAttribute('aria-hidden', 'true');
   feedbackTrack.appendChild(duplicateFeedbackGroup);
 }
-
-
